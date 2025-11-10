@@ -1,0 +1,63 @@
+.floating-booking {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--text-dark);
+  color: white;
+  padding: 16px 28px;
+  border-radius: 0;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  z-index: 999;
+  transition: all 0.3s ease;
+  border: 2px solid var(--text-dark);
+}
+
+.floating-booking:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.floating-booking svg {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .floating-booking {
+    bottom: 20px;
+    right: 20px;
+    padding: 14px 20px;
+    font-size: 0.9rem;
+  }
+
+  .floating-booking svg {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating-booking span {
+    display: none;
+  }
+
+  .floating-booking {
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+  }
+
+  .floating-booking svg {
+    font-size: 1.4rem;
+  }
+}
+
